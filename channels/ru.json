@@ -2592,7 +2592,8 @@
     {
       "name": "RT Arab",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "RT"
     },
     {
       "name": "Bridge TV",

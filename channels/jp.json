@@ -86,7 +86,7 @@
     {
       "name": "Fuji TV One",
       "isFree": true,
-      "retransmits": "Fuji TV",
+      "retransmits": "Fuji",
       "shortName": "Fuji",
       "website": "https://www.fujitv.co.jp",
       "priority": 8
@@ -119,11 +119,19 @@
     {
       "name": "MBS",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "TBS"
     },
     {
       "name": "MX Live",
       "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "NHK",
+      "isFree": true,
+      "keywords": "nhk -world -g -e -bs -educational -premium -chinese -kishou-saigai",
+      "website": "https://www.nhk.or.jp",
       "priority": 5
     },
     {
@@ -184,11 +192,6 @@
       "isFree": true,
       "keywords": "nhk world -japan",
       "website": "https://www3.nhk.or.jp/nhkworld",
-      "priority": 5
-    },
-    {
-      "name": "NHK华语视界",
-      "isFree": true,
       "priority": 5
     },
     {

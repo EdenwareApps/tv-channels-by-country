@@ -397,9 +397,8 @@
     {
       "name": "EWTN Canada",
       "isFree": true,
-      "retransmits": "EWTN",
       "website": "https://ewtn.com",
-      "priority": 8
+      "priority": 4
     },
     {
       "name": "GurSikh Sabha",
@@ -1442,12 +1441,14 @@
       "name": "CTV Toronto",
       "isFree": true,
       "keywords": "ctv toronto -cfto -dt",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CTV"
     },
     {
       "name": "CTV Toronto CFTO-DT",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CTV"
     },
     {
       "name": "CTV2 Barrie CKVR-DT",
@@ -1473,12 +1474,14 @@
       "name": "CityTV Toronto",
       "isFree": true,
       "keywords": "citytv toronto -cfto -dt",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Citytv"
     },
     {
       "name": "CityTV Toronto CFTO-DT",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Citytv"
     },
     {
       "name": "Deal or no Deal",
@@ -4504,13 +4507,15 @@
       "name": "Noovo Estrie",
       "isFree": true,
       "website": "https://noovo.ca/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Noovo"
     },
     {
       "name": "Noovo Quebec",
       "isFree": true,
       "website": "https://noovo.ca/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "Noovo"
     },
     {
       "name": "NousTV",
@@ -4969,24 +4974,28 @@
       "name": "TVA Abitibi-Temiscamingue",
       "isFree": true,
       "website": "http://www.tvaabitibi.ca/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "TVA"
     },
     {
       "name": "TVA Est-du-Quebec",
       "isFree": true,
       "website": "https://www.qub.ca/tvaplus/tva",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "TVA"
     },
     {
       "name": "TVA Montreal + 3",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "TVA"
     },
     {
       "name": "TVA West",
       "isFree": true,
       "website": "https://www.qub.ca/tvaplus/tva",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "TVA"
     },
     {
       "name": "tvcTK",

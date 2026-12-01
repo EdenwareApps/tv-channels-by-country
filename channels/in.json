@@ -124,14 +124,14 @@
     {
       "name": "DD Bangla",
       "isFree": true,
-      "retransmits": "Doordarshan",
+      "retransmits": "DD National",
       "website": "https://www.ddindia.gov.in",
       "priority": 8
     },
     {
       "name": "DD Malayalam",
       "isFree": true,
-      "retransmits": "Doordarshan",
+      "retransmits": "DD National",
       "website": "https://www.ddindia.gov.in",
       "priority": 8
     },

@@ -21,7 +21,8 @@
     {
       "name": "CJB청주방송",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "SBS"
     },
     {
       "name": "CTS기독교TV",
@@ -71,7 +72,8 @@
     {
       "name": "JIBS SBS",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "SBS"
     },
     {
       "name": "JTBC",
@@ -129,7 +131,8 @@
     {
       "name": "MBC Yeosu",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "MBC"
     },
     {
       "name": "MTN",
@@ -165,7 +168,8 @@
     {
       "name": "SBS KNN",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "SBS"
     },
     {
       "name": "SBS Plus",
@@ -180,7 +184,8 @@
     {
       "name": "TBC 대구",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "SBS"
     },
     {
       "name": "TV Work Net",
@@ -708,7 +713,8 @@
       "name": "JTV",
       "isFree": true,
       "website": "http://www.jtv.co.kr/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "SBS"
     },
     {
       "name": "KBS 1TV",
@@ -817,7 +823,8 @@
       "name": "MBC Gyeongnam",
       "isFree": true,
       "website": "https://mbcgn.kr/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "MBC"
     },
     {
       "name": "MBC Net",

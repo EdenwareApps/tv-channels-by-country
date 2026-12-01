@@ -1164,7 +1164,7 @@
       "priority": 8
     },
     {
-      "name": "FITE 24/ 7",
+      "name": "FITE 24/7",
       "website": "https://watch.plex.tv/live-tv/channel/fite-24-7",
       "priority": 8
     },
@@ -7651,7 +7651,7 @@
       "priority": 3
     },
     {
-      "name": "Dateline 24/ 7",
+      "name": "Dateline 24/7",
       "isFree": true,
       "website": "https://www.xumo.tv/live-guide/dateline-24-7",
       "priority": 5
@@ -13216,7 +13216,7 @@
       "priority": 5
     },
     {
-      "name": "PBS Kids 24/ 7",
+      "name": "PBS Kids 24/7",
       "isFree": true,
       "priority": 5
     },
@@ -14841,19 +14841,19 @@
     {
       "name": "CBS 47",
       "isFree": true,
-      "retransmits": "CBS News",
+      "retransmits": "CBS",
       "priority": 8
     },
     {
       "name": "CBS 7 Dayton",
       "isFree": true,
-      "retransmits": "CBS News",
+      "retransmits": "CBS",
       "priority": 8
     },
     {
       "name": "CBS 7 Seattle",
       "isFree": true,
-      "retransmits": "CBS News",
+      "retransmits": "CBS",
       "priority": 8
     },
     {
@@ -14888,7 +14888,8 @@
     {
       "name": "CNBC Europe",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CNBC"
     },
     {
       "name": "CNBC Indonesia",
@@ -14938,88 +14939,88 @@
     {
       "name": "FOX 10 Phoenix",
       "isFree": true,
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "priority": 8
     },
     {
       "name": "FOX 11 Los Angeles",
       "isFree": true,
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "shortName": "F1LA",
       "priority": 8
     },
     {
       "name": "FOX 2 Detroit",
       "isFree": true,
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "priority": 8
     },
     {
       "name": "FOX 2 San Francisco",
       "isFree": true,
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "shortName": "F2SF",
       "priority": 8
     },
     {
       "name": "FOX 23 News",
       "isFree": true,
-      "retransmits": "FOX News",
-      "priority": 8
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 23 Tulsa",
       "isFree": true,
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "priority": 8
     },
     {
       "name": "FOX 26 Houston",
       "isFree": true,
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "priority": 8
     },
     {
       "name": "FOX 30 News",
       "isFree": true,
-      "retransmits": "FOX News",
-      "priority": 8
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 4 Dallas",
       "isFree": true,
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "priority": 8
     },
     {
       "name": "FOX 45 News",
       "isFree": true,
-      "retransmits": "FOX News",
-      "priority": 8
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 5 Atlanta",
       "isFree": true,
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "priority": 8
     },
     {
       "name": "FOX 5 NY",
       "isFree": true,
       "keywords": "fox 5 ny | fox 5 new york",
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "priority": 8
     },
     {
       "name": "FOX 7 Austin",
       "isFree": true,
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "priority": 8
     },
     {
       "name": "FOX 9 ST Paul Minneapolis",
       "isFree": true,
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "shortName": "F9SPM",
       "priority": 8
     },
@@ -15038,7 +15039,8 @@
     {
       "name": "FOX News Now",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX News"
     },
     {
       "name": "FOX News Radio",
@@ -15048,7 +15050,7 @@
     {
       "name": "FOX Q13 Seattle",
       "isFree": true,
-      "retransmits": "FOX News",
+      "retransmits": "FOX",
       "priority": 8
     },
     {
@@ -15059,8 +15061,7 @@
     {
       "name": "FOX Business",
       "isFree": true,
-      "retransmits": "FOX News",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "FOX Weather",
@@ -15287,8 +15288,7 @@
     {
       "name": "Newsy Top Stories",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "Newsy"
+      "priority": 5
     },
     {
       "name": "OAN",
@@ -15299,8 +15299,7 @@
     {
       "name": "OAN Encore",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "OAN"
+      "priority": 5
     },
     {
       "name": "One America News",
@@ -15322,13 +15321,13 @@
       "name": "RT America",
       "isFree": true,
       "keywords": "rt america -us",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "RT"
     },
     {
       "name": "RT",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "RT America"
+      "priority": 8
     },
     {
       "name": "Real Vision",
@@ -15360,7 +15359,7 @@
       "priority": 5
     },
     {
-      "name": "Stirr News 24/ 7",
+      "name": "Stirr News 24/7",
       "isFree": true,
       "priority": 5
     },
@@ -15403,8 +15402,7 @@
     {
       "name": "Top Stories by Newsy",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "Newsy"
+      "priority": 5
     },
     {
       "name": "USA Today",
@@ -15646,94 +15644,109 @@
       "priority": 5
     },
     {
-      "name": "CBS News 24/ 7",
+      "name": "CBS News 24/7",
       "isFree": true,
       "website": "https://www.cbsnews.com/",
-      "priority": 8
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Baltimore",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-baltimore",
-      "priority": 6
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Bay Area",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-bay-area",
-      "priority": 6
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Boston",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-boston",
-      "priority": 6
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Chicago",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-chicago",
-      "priority": 6
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Colorado",
       "isFree": true,
       "website": "https://www.pluto.tv/en/live-tv/cbs-news-colorado/details",
-      "priority": 6
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Detroit",
       "isFree": true,
       "website": "https://www.cbsnews.com/detroit/live/",
-      "priority": 6
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News DFW",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-dfw",
-      "priority": 6
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Los Angeles",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-los-angeles-2",
-      "priority": 6
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Miami",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-miami",
-      "priority": 6
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Minnesota",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-minnesota",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News New York",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-new-york-2",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Philly",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-philly",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Pittsburgh",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-pittsburgh",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CBS News Sacramento",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cbs-news-sacramento",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CGTN America",
@@ -15762,13 +15775,11 @@
     {
       "name": "CNN Airport",
       "website": "http://edition.cnn.com/CNN/Programs/airport.network/homepage.html",
-      "priority": 8,
-      "retransmits": "CNN"
+      "priority": 5
     },
     {
       "name": "CNN Checkout",
-      "priority": 8,
-      "retransmits": "CNN"
+      "priority": 5
     },
     {
       "name": "CNN en Espanol",
@@ -15778,8 +15789,7 @@
     {
       "name": "CNN Headlines",
       "website": "https://edition.cnn.com/videos/fast/cnn-headlines",
-      "priority": 8,
-      "retransmits": "CNN"
+      "priority": 5
     },
     {
       "name": "CNN International",
@@ -15788,19 +15798,16 @@
     },
     {
       "name": "CNN Originals",
-      "priority": 8,
-      "retransmits": "CNN"
+      "priority": 5
     },
     {
       "name": "CNN RePlay",
       "website": "https://pluto.tv/en/live-tv/5421f71da6af422839419cb3",
-      "priority": 8,
-      "retransmits": "CNN"
+      "priority": 5
     },
     {
       "name": "CNN Xpress",
-      "priority": 8,
-      "retransmits": "CNN"
+      "priority": 5
     },
     {
       "name": "Didar Global",
@@ -18887,7 +18894,8 @@
     {
       "name": "ABC EAST",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "ABC"
     },
     {
       "name": "ACC",
@@ -18909,13 +18917,11 @@
     },
     {
       "name": "AMC Presents",
-      "priority": 8,
-      "retransmits": "AMC"
+      "priority": 5
     },
     {
       "name": "AMC Slightly Off",
-      "priority": 8,
-      "retransmits": "AMC"
+      "priority": 5
     },
     {
       "name": "AMG",
@@ -18968,29 +18974,24 @@
     {
       "name": "Adult Swim Channel 5",
       "shortName": "ASC 5",
-      "priority": 8,
-      "retransmits": "Adult Swim"
+      "priority": 5
     },
     {
       "name": "Adult Swim Fishcam",
-      "priority": 8,
-      "retransmits": "Adult Swim"
+      "priority": 5
     },
     {
       "name": "Adult Swim Infomercials",
-      "priority": 8,
-      "retransmits": "Adult Swim"
+      "priority": 5
     },
     {
       "name": "Adult Swim Last Stream On The Left",
       "shortName": "ASLSOTL",
-      "priority": 8,
-      "retransmits": "Adult Swim"
+      "priority": 5
     },
     {
       "name": "Adult Swim Metalocalypse",
-      "priority": 8,
-      "retransmits": "Adult Swim"
+      "priority": 5
     },
     {
       "name": "Alright",
@@ -19470,7 +19471,8 @@
     {
       "name": "FOX West Seattle",
       "isFree": true,
-      "priority": 6
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "Fail Army",
@@ -19775,8 +19777,7 @@
     {
       "name": "KET PBS Kids",
       "isFree": true,
-      "retransmits": "PBS",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "KMTV",
@@ -20236,14 +20237,12 @@
     {
       "name": "PBS America",
       "isFree": true,
-      "retransmits": "PBS",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "PBS Create Los Angeles",
       "isFree": true,
-      "retransmits": "PBS",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "PBS Dallas",
@@ -22607,7 +22606,7 @@
       "priority": 5
     },
     {
-      "name": "Cats 24/ 7",
+      "name": "Cats 24/7",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/cats-247",
       "priority": 5
@@ -34847,14 +34846,12 @@
     {
       "name": "KOCB DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOCB DT"
+      "priority": 5
     },
     {
       "name": "KOCB DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOCB DT"
+      "priority": 5
     },
     {
       "name": "KOCE DT 2",
@@ -34876,22 +34873,19 @@
     {
       "name": "KOCO DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOCO DT"
+      "priority": 5
     },
     {
       "name": "KOCO DT 5",
       "isFree": true,
       "website": "https://www.koco.com/",
-      "priority": 8,
-      "retransmits": "KOCO DT"
+      "priority": 5
     },
     {
       "name": "KOCO DT 6",
       "isFree": true,
       "website": "https://www.koco.com/",
-      "priority": 8,
-      "retransmits": "KOCO DT"
+      "priority": 5
     },
     {
       "name": "Kocowa",
@@ -34914,14 +34908,12 @@
     {
       "name": "KOCW DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOCW DT"
+      "priority": 5
     },
     {
       "name": "KOCW DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOCW DT"
+      "priority": 5
     },
     {
       "name": "KOCY LP",
@@ -34938,20 +34930,17 @@
     {
       "name": "KODE DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KODE DT"
+      "priority": 5
     },
     {
       "name": "KODE DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KODE DT"
+      "priority": 5
     },
     {
       "name": "KODE DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KODE DT"
+      "priority": 5
     },
     {
       "name": "KODF LD 2",
@@ -34977,22 +34966,19 @@
     {
       "name": "KOFY DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOFY DT"
+      "priority": 5
     },
     {
       "name": "KOFY DT 7",
       "isFree": true,
       "website": "https://www.kofytv.com/",
-      "priority": 8,
-      "retransmits": "KOFY DT"
+      "priority": 5
     },
     {
       "name": "KOFY DT 8",
       "isFree": true,
       "website": "https://www.kofytv.com/",
-      "priority": 8,
-      "retransmits": "KOFY DT"
+      "priority": 5
     },
     {
       "name": "KOGG DT",
@@ -35021,8 +35007,7 @@
       "name": "KOHD DT 2",
       "isFree": true,
       "website": "https://www.centraloregondaily.com/kohd-abc/",
-      "priority": 8,
-      "retransmits": "KOHD DT"
+      "priority": 5
     },
     {
       "name": "KOIN DT",
@@ -35033,14 +35018,12 @@
     {
       "name": "KOIN DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOIN DT"
+      "priority": 5
     },
     {
       "name": "KOIN DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOIN DT"
+      "priority": 5
     },
     {
       "name": "KOKH DT",
@@ -35051,14 +35034,12 @@
     {
       "name": "KOKH DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOKH DT"
+      "priority": 5
     },
     {
       "name": "KOKH DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOKH DT"
+      "priority": 5
     },
     {
       "name": "KOKI DT",
@@ -35069,14 +35050,12 @@
     {
       "name": "KOKI DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOKI DT"
+      "priority": 5
     },
     {
       "name": "KOKI DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KOKI DT"
+      "priority": 5
     },
     {
       "name": "KOLD DT",
@@ -40485,26 +40464,22 @@
       "name": "KVOA DT 2",
       "isFree": true,
       "website": "https://www.kvoa.com/",
-      "priority": 8,
-      "retransmits": "KVOA DT"
+      "priority": 5
     },
     {
       "name": "KVOA DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVOA DT"
+      "priority": 5
     },
     {
       "name": "KVOA DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVOA DT"
+      "priority": 5
     },
     {
       "name": "KVOA DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVOA DT"
+      "priority": 5
     },
     {
       "name": "KVOS DT",
@@ -40515,32 +40490,27 @@
     {
       "name": "KVOS DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVOS DT"
+      "priority": 5
     },
     {
       "name": "KVOS DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVOS DT"
+      "priority": 5
     },
     {
       "name": "KVOS DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVOS DT"
+      "priority": 5
     },
     {
       "name": "KVOS DT 6",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVOS DT"
+      "priority": 5
     },
     {
       "name": "KVOS DT 8",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVOS DT"
+      "priority": 5
     },
     {
       "name": "KVPA LD 2",
@@ -40574,8 +40544,7 @@
     {
       "name": "KVRR DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVRR DT"
+      "priority": 5
     },
     {
       "name": "KVSN DT",
@@ -40586,20 +40555,17 @@
     {
       "name": "KVSN DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVSN DT"
+      "priority": 5
     },
     {
       "name": "KVSN DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVSN DT"
+      "priority": 5
     },
     {
       "name": "KVSN DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVSN DT"
+      "priority": 5
     },
     {
       "name": "KVTE LP",
@@ -40615,26 +40581,22 @@
     {
       "name": "KVUE DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVUE DT"
+      "priority": 5
     },
     {
       "name": "KVUE DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVUE DT"
+      "priority": 5
     },
     {
       "name": "KVUE DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVUE DT"
+      "priority": 5
     },
     {
       "name": "KVUE DT 6",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVUE DT"
+      "priority": 5
     },
     {
       "name": "KVUI DT",
@@ -40645,38 +40607,32 @@
     {
       "name": "KVUI DT 10",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVUI DT"
+      "priority": 5
     },
     {
       "name": "KVUI DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVUI DT"
+      "priority": 5
     },
     {
       "name": "KVUI DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVUI DT"
+      "priority": 5
     },
     {
       "name": "KVUI DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVUI DT"
+      "priority": 5
     },
     {
       "name": "KVUI DT 6",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVUI DT"
+      "priority": 5
     },
     {
       "name": "KVUI DT 8",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "KVUI DT"
+      "priority": 5
     },
     {
       "name": "KVVB LD",
@@ -43724,8 +43680,7 @@
     {
       "name": "PBS Travel",
       "isFree": true,
-      "retransmits": "PBS",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "PCATV",
@@ -45378,44 +45333,37 @@
     {
       "name": "Showtime 2",
       "website": "https://www.sho.com/",
-      "priority": 8,
-      "retransmits": "Showtime"
+      "priority": 5
     },
     {
       "name": "Showtime Extreme",
       "website": "https://www.sho.com/",
-      "priority": 8,
-      "retransmits": "Showtime"
+      "priority": 5
     },
     {
       "name": "Showtime Family Zone",
       "website": "https://www.sho.com/",
-      "priority": 8,
-      "retransmits": "Showtime"
+      "priority": 5
     },
     {
       "name": "Showtime Next",
       "website": "https://www.sho.com/",
-      "priority": 8,
-      "retransmits": "Showtime"
+      "priority": 5
     },
     {
       "name": "Showtime Selects",
       "website": "https://pluto.tv/en/live-tv/showtime-selects",
-      "priority": 8,
-      "retransmits": "Showtime"
+      "priority": 5
     },
     {
       "name": "Showtime Showcase",
       "website": "https://www.sho.com/",
-      "priority": 8,
-      "retransmits": "Showtime"
+      "priority": 5
     },
     {
       "name": "Showtime Women",
       "website": "https://www.sho.com/",
-      "priority": 8,
-      "retransmits": "Showtime"
+      "priority": 5
     },
     {
       "name": "Sho x Bet",
@@ -46693,7 +46641,8 @@
       "name": "truTV Latin America",
       "isFree": true,
       "website": "http://www.trutvla.com/",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "TruTV"
     },
     {
       "name": "Tu Cine",
@@ -48239,20 +48188,17 @@
     {
       "name": "WABC DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WABC DT"
+      "priority": 5
     },
     {
       "name": "WABC DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WABC DT"
+      "priority": 5
     },
     {
       "name": "WABC DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WABC DT"
+      "priority": 5
     },
     {
       "name": "WABE DT",
@@ -48356,20 +48302,17 @@
     {
       "name": "WACH DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WACH DT"
+      "priority": 5
     },
     {
       "name": "WACH DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WACH DT"
+      "priority": 5
     },
     {
       "name": "WACH DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WACH DT"
+      "priority": 5
     },
     {
       "name": "WACN LP",
@@ -49485,20 +49428,17 @@
     {
       "name": "WBFF DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBFF DT"
+      "priority": 5
     },
     {
       "name": "WBFF DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBFF DT"
+      "priority": 5
     },
     {
       "name": "WBFF DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBFF DT"
+      "priority": 5
     },
     {
       "name": "WBFS DT",
@@ -49509,26 +49449,22 @@
     {
       "name": "WBFS DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBFS DT"
+      "priority": 5
     },
     {
       "name": "WBFS DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBFS DT"
+      "priority": 5
     },
     {
       "name": "WBFS DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBFS DT"
+      "priority": 5
     },
     {
       "name": "WBFS DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBFS DT"
+      "priority": 5
     },
     {
       "name": "WBGH CD",
@@ -49578,8 +49514,7 @@
     {
       "name": "WBGU DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBGU DT 2"
+      "priority": 5
     },
     {
       "name": "WBIF DT",
@@ -49612,26 +49547,22 @@
     {
       "name": "WBIR DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBIR DT"
+      "priority": 5
     },
     {
       "name": "WBIR DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBIR DT"
+      "priority": 5
     },
     {
       "name": "WBIR DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBIR DT"
+      "priority": 5
     },
     {
       "name": "WBIR DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBIR DT"
+      "priority": 5
     },
     {
       "name": "WBKB DT",
@@ -49642,14 +49573,12 @@
     {
       "name": "WBKB DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBKB DT"
+      "priority": 5
     },
     {
       "name": "WBKB DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBKB DT"
+      "priority": 5
     },
     {
       "name": "WBKI DT",
@@ -49660,32 +49589,27 @@
     {
       "name": "WBKI DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBKI DT"
+      "priority": 5
     },
     {
       "name": "WBKI DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBKI DT"
+      "priority": 5
     },
     {
       "name": "WBKI DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBKI DT"
+      "priority": 5
     },
     {
       "name": "WBKI DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBKI DT"
+      "priority": 5
     },
     {
       "name": "WBKI DT 6",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBKI DT"
+      "priority": 5
     },
     {
       "name": "WBKO DT",
@@ -49695,14 +49619,12 @@
     {
       "name": "WBKO DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBKO DT"
+      "priority": 5
     },
     {
       "name": "WBKO DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WBKO DT"
+      "priority": 5
     },
     {
       "name": "WBKP DT",
@@ -53374,20 +53296,17 @@
     {
       "name": "WETA DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WETA DT"
+      "priority": 5
     },
     {
       "name": "WETA DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WETA DT"
+      "priority": 5
     },
     {
       "name": "WETA DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WETA DT"
+      "priority": 5
     },
     {
       "name": "WETAH D",
@@ -53409,8 +53328,7 @@
     {
       "name": "WETK DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WETK DT"
+      "priority": 5
     },
     {
       "name": "WETK",
@@ -53428,22 +53346,19 @@
       "name": "WETM DT 2",
       "isFree": true,
       "website": "https://www.mytwintiers.com/",
-      "priority": 8,
-      "retransmits": "WETM DT"
+      "priority": 5
     },
     {
       "name": "WETM DT 3",
       "isFree": true,
       "website": "https://www.mytwintiers.com/",
-      "priority": 8,
-      "retransmits": "WETM DT"
+      "priority": 5
     },
     {
       "name": "WETM DT 4",
       "isFree": true,
       "website": "https://www.mytwintiers.com/",
-      "priority": 8,
-      "retransmits": "WETM DT"
+      "priority": 5
     },
     {
       "name": "WEUX DT",
@@ -53480,8 +53395,7 @@
     {
       "name": "WEVV DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WEVV DT"
+      "priority": 5
     },
     {
       "name": "WEWS DT 2",
@@ -55165,14 +55079,12 @@
       "name": "WGME DT 2",
       "isFree": true,
       "website": "https://wgme.com/",
-      "priority": 8,
-      "retransmits": "WGME DT"
+      "priority": 5
     },
     {
       "name": "WGME DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGME DT"
+      "priority": 5
     },
     {
       "name": "WGMU LP",
@@ -55189,26 +55101,22 @@
     {
       "name": "WGN DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGN DT"
+      "priority": 5
     },
     {
       "name": "WGN DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGN DT"
+      "priority": 5
     },
     {
       "name": "WGN DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGN DT"
+      "priority": 5
     },
     {
       "name": "WGN DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGN DT"
+      "priority": 5
     },
     {
       "name": "WGNM DT",
@@ -55219,15 +55127,13 @@
     {
       "name": "WGNM DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGNM DT"
+      "priority": 5
     },
     {
       "name": "WGNM DT 4",
       "isFree": true,
       "website": "https://www.ctnonline.com/affiliate/wgnm-tv/",
-      "priority": 8,
-      "retransmits": "WGNM DT"
+      "priority": 5
     },
     {
       "name": "WGNO DT",
@@ -55238,20 +55144,17 @@
     {
       "name": "WGNO DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGNO DT"
+      "priority": 5
     },
     {
       "name": "WGNO DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGNO DT"
+      "priority": 5
     },
     {
       "name": "WGNO DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGNO DT"
+      "priority": 5
     },
     {
       "name": "WGNT DT",
@@ -55262,20 +55165,17 @@
     {
       "name": "WGNT DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGNT DT"
+      "priority": 5
     },
     {
       "name": "WGNT DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGNT DT"
+      "priority": 5
     },
     {
       "name": "WGNT DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGNT DT"
+      "priority": 5
     },
     {
       "name": "WGPS LP",
@@ -55327,8 +55227,7 @@
     {
       "name": "WGPT DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGPT DT"
+      "priority": 5
     },
     {
       "name": "WGPX DT",
@@ -55338,32 +55237,27 @@
     {
       "name": "WGPX DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGPX DT"
+      "priority": 5
     },
     {
       "name": "WGPX DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGPX DT"
+      "priority": 5
     },
     {
       "name": "WGPX DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGPX DT"
+      "priority": 5
     },
     {
       "name": "WGPX DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGPX DT"
+      "priority": 5
     },
     {
       "name": "WGPX DT 6",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGPX DT"
+      "priority": 5
     },
     {
       "name": "WGRZ DT",
@@ -55374,26 +55268,22 @@
     {
       "name": "WGRZ DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGRZ DT"
+      "priority": 5
     },
     {
       "name": "WGRZ DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGRZ DT"
+      "priority": 5
     },
     {
       "name": "WGRZ DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGRZ DT"
+      "priority": 5
     },
     {
       "name": "WGRZ DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WGRZ DT"
+      "priority": 5
     },
     {
       "name": "WGSA DT",
@@ -60224,32 +60114,27 @@
     {
       "name": "WLOX DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLOX DT"
+      "priority": 5
     },
     {
       "name": "WLOX DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLOX DT"
+      "priority": 5
     },
     {
       "name": "WLOX DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLOX DT"
+      "priority": 5
     },
     {
       "name": "WLOX DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLOX DT"
+      "priority": 5
     },
     {
       "name": "WLOX DT 6",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLOX DT"
+      "priority": 5
     },
     {
       "name": "WLPC CD",
@@ -60274,32 +60159,27 @@
     {
       "name": "WLPX DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLPX DT"
+      "priority": 5
     },
     {
       "name": "WLPX DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLPX DT"
+      "priority": 5
     },
     {
       "name": "WLPX DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLPX DT"
+      "priority": 5
     },
     {
       "name": "WLPX DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLPX DT"
+      "priority": 5
     },
     {
       "name": "WLPX DT 6",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLPX DT"
+      "priority": 5
     },
     {
       "name": "WLQP LP",
@@ -60322,14 +60202,12 @@
     {
       "name": "WLS DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLS DT"
+      "priority": 5
     },
     {
       "name": "WLS DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLS DT"
+      "priority": 5
     },
     {
       "name": "WLTV DT",
@@ -60340,20 +60218,17 @@
     {
       "name": "WLTV DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLTV DT"
+      "priority": 5
     },
     {
       "name": "WLTV DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLTV DT"
+      "priority": 5
     },
     {
       "name": "WLTV DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLTV DT"
+      "priority": 5
     },
     {
       "name": "WLTX DT",
@@ -60364,26 +60239,22 @@
     {
       "name": "WLTX DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLTX DT"
+      "priority": 5
     },
     {
       "name": "WLTX DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLTX DT"
+      "priority": 5
     },
     {
       "name": "WLTX DT 4",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLTX DT"
+      "priority": 5
     },
     {
       "name": "WLTX DT 5",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLTX DT"
+      "priority": 5
     },
     {
       "name": "WLTZ DT",
@@ -60394,14 +60265,12 @@
     {
       "name": "WLTZ DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLTZ DT"
+      "priority": 5
     },
     {
       "name": "WLTZ DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLTZ DT"
+      "priority": 5
     },
     {
       "name": "WLUC DT",
@@ -60413,14 +60282,12 @@
       "name": "WLUC DT 2",
       "isFree": true,
       "website": "https://www.uppermichiganssource.com/",
-      "priority": 8,
-      "retransmits": "WLUC DT"
+      "priority": 5
     },
     {
       "name": "WLUC DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLUC DT"
+      "priority": 5
     },
     {
       "name": "WLUK DT",
@@ -60431,14 +60298,12 @@
     {
       "name": "WLUK DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLUK DT"
+      "priority": 5
     },
     {
       "name": "WLUK DT 3",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLUK DT"
+      "priority": 5
     },
     {
       "name": "WLVI DT",
@@ -60449,8 +60314,7 @@
     {
       "name": "WLVI DT 2",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "WLVI DT"
+      "priority": 5
     },
     {
       "name": "WLVO LD",
@@ -73430,7 +73294,8 @@
     {
       "name": "AMC Latin America",
       "website": "http://www.amctv.la/",
-      "priority": 3
+      "priority": 8,
+      "retransmits": "AMC"
     },
     {
       "name": "AMC Thrillers",
@@ -73838,7 +73703,7 @@
       "priority": 5
     },
     {
-      "name": "Dogs 24/ 7",
+      "name": "Dogs 24/7",
       "isFree": true,
       "website": "https://pluto.tv/en/live-tv/dogs-247",
       "priority": 5
@@ -76460,7 +76325,8 @@
     {
       "name": "CBS THV11 Little Rock",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CBS"
     },
     {
       "name": "CBSN 2 Chicago",
@@ -76508,7 +76374,8 @@
     {
       "name": "CBSN Live Event",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "CBS News"
     },
     {
       "name": "CC",
@@ -76550,76 +76417,90 @@
     {
       "name": "FOX 13 Memphis",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 13 Tampa Bay",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 15 West Texas Abilene",
       "isFree": true,
       "shortName": "F1WTA",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 2 St",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 28 Savannah",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 29 Philadelphia",
       "isFree": true,
       "shortName": "F2P",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 32 Chicago",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 35 Orlando",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 43 Harrisburg",
       "isFree": true,
       "shortName": "F4H",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 5 New York",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 5 Washington",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 54",
       "isFree": true,
       "shortName": "F5H",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 6 Milwaukee",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "FOX 61 Hartford",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "FOX"
     },
     {
       "name": "Glendale 11",
@@ -77048,258 +76929,309 @@
     {
       "name": "PBS 12 Denver",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS 30 Charleston",
       "isFree": true,
       "shortName": "P3C",
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Albany",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Albuquerque",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Allentown",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Alliance",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Anchorage",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Appleton",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Arlington",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Athens",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Austin",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Bad Axe",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Baton Rouge",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Binghamton",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Birmingham",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Bloomington",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Boise",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Boston",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Bowling Green",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Bozeman",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Buffalo",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Burlington",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Carbondale",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Chapel Hill",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Charlotte",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Chattanooga",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Chicago",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Cincinnati",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Clearfield",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Cleveland",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS College Station",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Columbia",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Columbus",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Conway",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Cookeville",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Cordova",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Corpus Christi",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Dayton",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Denver",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Des Moines",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Detroit",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Duluth",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Durham",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS East Lansing",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Eureka",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Evansville",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Fairbanks",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Fargo",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Fort Myers",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Fort Wayne",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Gary",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Harrisburg",
@@ -77544,162 +77476,194 @@
     {
       "name": "PBS Providence",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Redding",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Reno",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Richmond",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Riverton",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Roanoke",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Rochester",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Rohnert Park",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Sacramento",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Salt Lake City",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS San Antonio",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS San Bernardino",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS San Diego",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS San Francisco",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Scranton",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Seattle",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Smoky Hills",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS South Bend",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Spokane",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Tacoma",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Tallahassee",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Tampa",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Topeka",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Tucson",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Urbana Champaign",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Vermillion",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Vincennes",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Warrensburg",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Washington",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Watertown",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS West Palm Beach",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PBS Wichita",
       "isFree": true,
-      "priority": 5
+      "priority": 8,
+      "retransmits": "PBS"
     },
     {
       "name": "PCC TV Pinellas County",
@@ -78180,8 +78144,7 @@
     {
       "name": "AFV en Español",
       "isFree": true,
-      "priority": 8,
-      "retransmits": "AFV"
+      "priority": 5
     },
     {
       "name": "Adult Swim Dream Corp LLC",
@@ -79720,8 +79683,7 @@
     {
       "name": "Super! SpongeBob",
       "website": "https://pluto.tv/en/live-tv/super-spongebob-it",
-      "priority": 8,
-      "retransmits": "SpongeBob Schwammkopf"
+      "priority": 5
     },
     {
       "name": "Super! Star",

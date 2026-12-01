@@ -23,10 +23,9 @@
     {
       "name": "ForoTV",
       "isFree": true,
-      "retransmits": "TV Azteca",
       "shortName": "Foro",
       "website": "https://www.tvazteca.com/forotv",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "MVM Noticias",
@@ -280,24 +279,21 @@
     {
       "name": "Canal Mundo+",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Once Internacional",
       "isFree": true,
-      "retransmits": "Canal Once",
       "shortName": "Canal Once",
       "website": "https://www.canaloncedigital.mx",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Once TV IPN",
       "isFree": true,
-      "retransmits": "Canal Once",
       "shortName": "Canal Once",
       "website": "https://www.canaloncedigital.mx",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Claro Sports",
@@ -371,24 +367,21 @@
     {
       "name": "Multimedios Guadalajara",
       "isFree": true,
-      "retransmits": "Multimedios",
       "shortName": "Multimedios",
       "website": "https://www.multimedios.com",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios Laguna",
       "isFree": true,
-      "retransmits": "Multimedios",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios Monterrey",
       "isFree": true,
-      "retransmits": "Multimedios",
       "shortName": "Multimedios",
       "website": "https://www.multimedios.com",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "México Travel",
@@ -405,10 +398,9 @@
     {
       "name": "Once Mexico",
       "isFree": true,
-      "retransmits": "Canal Once",
       "shortName": "Canal Once",
       "website": "https://www.canaloncedigital.mx",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "POP",
@@ -472,10 +464,9 @@
     {
       "name": "TV Azteca 7",
       "isFree": true,
-      "retransmits": "TV Azteca",
       "shortName": "Azteca 7",
       "website": "https://www.tvazteca.com",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "TV Lobo",
@@ -693,9 +684,8 @@
     {
       "name": "Canal 10.",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.diezpuntounotam.com/",
-      "priority": 8,
+      "priority": 5,
       "keywords": "canal 10 -cancun"
     },
     {
@@ -810,16 +800,14 @@
     {
       "name": "Canal 16.",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.setpuebla.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal 16. 2",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.setpuebla.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal 16 TV Sur Ocozocoautla",
@@ -885,9 +873,8 @@
     {
       "name": "Canal 26. 2",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://ryta.com.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal 29 de Airecable",
@@ -1031,61 +1018,52 @@
     {
       "name": "Canal del Congreso 45.",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.canaldelcongreso.gob.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal del Congreso 45. 2",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.canaldelcongreso.gob.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal del Congreso 45. 3",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.canaldelcongreso.gob.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Doce Huejutla",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Doce Panuco",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Doce Tantoyuca",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Doce",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Ocho",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://canalochotv.com/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Parlamento del Congreso de Jalisco",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://canalparlamento.congresojal.gob.mx/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Car One",
@@ -1374,44 +1352,38 @@
     {
       "name": "Multimedios Bajio",
       "isFree": true,
-      "retransmits": "Multimedios",
       "website": "https://www.multimedios.com/video/bajio-tv-en-vivo/v17351",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios CDMX",
       "isFree": true,
-      "retransmits": "Multimedios",
       "website": "https://www.multimedios.com/television",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios Ciudad Juarez",
       "isFree": true,
-      "retransmits": "Multimedios",
       "website": "https://www.multimedios.com/video/ciudad-juarez-tv-en-vivo/v19824",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios Plus",
       "isFree": true,
-      "retransmits": "Multimedios",
       "website": "https://www.multimediostv.com/programas",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios Puebla",
       "isFree": true,
-      "retransmits": "Multimedios",
       "website": "https://www.multimedios.com/video/puebla-tv-en-vivo/v17946",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Multimedios Saltillo",
       "isFree": true,
-      "retransmits": "Multimedios",
       "website": "https://www.multimedios.com/video/saltillo-tv-en-vivo/v17784",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "MVS",
@@ -2267,16 +2239,14 @@
     {
       "name": "Canal Cultural Huauchinango",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.canalcultural.tv/",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Canal Iberoamericano",
       "isFree": true,
-      "retransmits": "Canal Once",
       "website": "https://www.ilce.edu.mx/index.php/radio-y-tv",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "El Sonorense",
@@ -2536,8 +2506,7 @@
     {
       "name": "Canal Catorce",
       "isFree": true,
-      "retransmits": "Canal Once",
-      "priority": 8
+      "priority": 5
     },
     {
       "name": "Capital 21",
