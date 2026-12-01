@@ -67,7 +67,7 @@ function normalizeChannel(ch, cat) {
     priority = 8;
   }
   // Paid channels cannot have priority > 8
-  const isFree = ch.isFree ?? true;
+  const isFree = ch.isFree === true;
   if (!isFree && priority > 8) {
     priority = 8;
   }

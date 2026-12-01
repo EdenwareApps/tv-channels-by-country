@@ -103,7 +103,7 @@ Files: `channels/{country}.json`. Each file maps category name → array of chan
 | `keywords`     | string          | Search terms for M3U lookup. Use `-x` for excludes; `\|` for OR. |
 | `retransmits`  | string \| null  | Affiliate: parent network rebroadcast |
 | `shortName`    | string \| null  | Acronym or short name |
-| `isFree`       | boolean         | Free-to-air |
+| `isFree`       | boolean         | Free-to-air. `null` and omitted values are returned as `false`. |
 | `logo`         | string \| null  | Logo URL |
 | `website`      | string \| null  | Official site |
 | `priority`     | number          | 0–10, relative to country+category. Default 5. |

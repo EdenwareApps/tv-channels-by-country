@@ -1,6 +1,11 @@
 {
   "XXX": [
     {
+      "name": "Adult Channel",
+      "isFree": false,
+      "priority": 5
+    },
+    {
       "name": "AOV Adult Movie",
       "isFree": true,
       "priority": 5
@@ -18,6 +23,11 @@
     {
       "name": "Babes and Brazzers",
       "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "Babes TV",
+      "isFree": false,
       "priority": 5
     },
     {
@@ -44,12 +54,17 @@
     {
       "name": "Dorcel",
       "isFree": true,
-      "keywords": "dorcel -canada",
+      "keywords": "dorcel -canada -xxx",
       "priority": 5
     },
     {
       "name": "Dorcel Canada",
       "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "Dorcel XXX",
+      "isFree": false,
       "priority": 5
     },
     {
@@ -121,12 +136,13 @@
       "priority": 5
     },
     {
-      "name": "Red Hot",
+      "name": "Reality Kings TV",
       "isFree": true,
+      "keywords": "reality kings | rktv",
       "priority": 5
     },
     {
-      "name": "RKTV",
+      "name": "Red Hot",
       "isFree": true,
       "priority": 5
     },
@@ -190,12 +206,17 @@
     {
       "name": "Vivid",
       "isFree": true,
-      "keywords": "vivid -europe",
+      "keywords": "vivid -europe -touch",
       "priority": 5
     },
     {
       "name": "Vivid Europe",
       "isFree": true,
+      "priority": 5
+    },
+    {
+      "name": "Vivid Touch",
+      "isFree": false,
       "priority": 5
     },
     {
