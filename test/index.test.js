@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert';
-import { getChannels, listCountries } from '../dist/index.mjs';
+import { getChannels, listCountries, resolveChannel, search } from '../dist/index.mjs';
 
 describe('@edenware/tv-channels-by-country', () => {
   describe('getChannels', () => {
@@ -93,4 +93,19 @@ describe('@edenware/tv-channels-by-country', () => {
       assert.deepStrictEqual(countries, sorted, 'should be sorted');
     });
   });
+});
+
+it('resolves and searches catalog aliases without losing the station identity', async () => {
+  const feed = await resolveChannel('BR - Globo RJ FHD', 'BR');
+  assert.strictEqual(feed.channel.name, 'Globo Rio');
+  assert.strictEqual(feed.network.name, 'Globo');
+  assert.strictEqual((await resolveChannel('GloboSP.br', 'br')).network.name, 'Globo');
+  const station = await resolveChannel('Rede Globo', 'br');
+  assert.strictEqual(station.channel.name, 'Globo');
+  assert.strictEqual(station.network, station.channel);
+  assert.strictEqual((await resolveChannel('SBT SP', 'br')).channel.name, 'SBT');
+  assert.strictEqual((await resolveChannel('TVRI', 'id')).channel.name, 'TVRI');
+  assert.strictEqual(await resolveChannel('Rede Globo', 'id'), null);
+  const results = await search('Rede Globo', { countries: ['br'], retransmits: 'parents' });
+  assert.ok(results.some(channel => channel.name === 'Globo'));
 });

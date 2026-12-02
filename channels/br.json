@@ -1001,8 +1001,10 @@
     },
     {
       "name": "Rede CNT",
+      "aliases": ["CNT"],
       "isFree": true,
-      "priority": 2
+      "priority": 2,
+      "keywords": "cnt"
     },
     {
       "name": "Rede Família",
@@ -1116,9 +1118,11 @@
     },
     {
       "name": "TV Bahia",
+      "aliases": ["Globo Bahia"],
       "isFree": true,
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "tv bahia | globo bahia"
     },
     {
       "name": "TV Beira Rio",
@@ -1175,7 +1179,7 @@
     {
       "name": "TV Diário",
       "isFree": true,
-      "keywords": "tv diario -do -sertao | tv diario -do -sertao -macapa -mogi -das -cruzes",
+      "keywords": "tv diario -do -sertao",
       "priority": 5,
       "website": "http://tvdiario.verdesmares.com.br/"
     },
@@ -1740,10 +1744,12 @@
     },
     {
       "name": "Band São Paulo",
+      "aliases": ["Band SP"],
       "isFree": true,
       "website": "https://www.band.uol.com.br/",
       "priority": 8,
-      "retransmits": "Band"
+      "retransmits": "Band",
+      "keywords": "band sao paulo | band sp -interior"
     },
     {
       "name": "Band SP Interior",
@@ -1949,10 +1955,12 @@
     },
     {
       "name": "EPTV Campinas e região",
+      "aliases": ["EPTV"],
       "isFree": true,
       "website": "http://globoesporte.globo.com/sp/campinas-e-regiao/",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "eptv -central -ribeirao -carlos -araraquara -minas"
     },
     {
       "name": "EPTV Central",
@@ -2061,10 +2069,12 @@
     },
     {
       "name": "InterTV Serra,Mar",
+      "aliases": ["Inter TV Serra e Mar"],
       "isFree": true,
       "website": "http://intertvonline.globo.com/",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "intertv serra,mar | inter tv serra e mar"
     },
     {
       "name": "InterTV Vales de Minas Gerais",
@@ -2111,6 +2121,7 @@
     },
     {
       "name": "NSC",
+      "aliases": ["NSC TV"],
       "isFree": true,
       "keywords": "nsc tv -blumenau -centro -oeste -chapeco -criciuma -florianopolis -joinville",
       "website": "http://redeglobo.globo.com/sc/nsctv/",
@@ -2254,9 +2265,11 @@
     },
     {
       "name": "RBS TV RS",
+      "aliases": ["RBS TV"],
       "isFree": true,
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "rbs tv -caxias -pelotas -alegre -maria"
     },
     {
       "name": "RBS TV Santa Maria",
@@ -2304,10 +2317,12 @@
     },
     {
       "name": "Record Brasília",
+      "aliases": ["Record DF"],
       "isFree": true,
       "website": "http://noticias.r7.com/brasilia",
       "priority": 8,
-      "retransmits": "Record"
+      "retransmits": "Record",
+      "keywords": "record brasilia | record df"
     },
     {
       "name": "Record Cabrália",
@@ -2366,8 +2381,9 @@
     },
     {
       "name": "Record Rio",
+      "aliases": ["Record RJ"],
       "isFree": true,
-      "keywords": "record rio -preto",
+      "keywords": "record rio -preto | record rj -interior -preto",
       "retransmits": "Record",
       "website": "http://Recordrio.com.br/",
       "priority": 8
@@ -2381,10 +2397,12 @@
     },
     {
       "name": "Record São Paulo",
+      "aliases": ["Record SP"],
       "isFree": true,
       "retransmits": "Record",
       "website": "http://Record.r7.com/",
-      "priority": 9
+      "priority": 9,
+      "keywords": "record sao paulo | record sp -interior"
     },
     {
       "name": "Rede 21",
@@ -2717,9 +2735,11 @@
     },
     {
       "name": "SBT",
+      "aliases": ["Sistema Brasileiro de Televisão", "SBT SP", "SBT São Paulo"],
       "isFree": true,
       "website": "https://www.sbt.com.br/",
-      "priority": 10
+      "priority": 10,
+      "keywords": "sbt | sistema brasileiro de televisao"
     },
     {
       "name": "SBT Para",
@@ -2893,10 +2913,12 @@
     },
     {
       "name": "TV Alterosa Interior",
+      "aliases": ["TV Alterosa"],
       "isFree": true,
       "website": "https://www.alterosa.com.br/",
       "priority": 8,
-      "retransmits": "SBT"
+      "retransmits": "SBT",
+      "keywords": "tv alterosa -centro -oeste -leste -mata"
     },
     {
       "name": "TV Alterosa Leste",
@@ -2931,10 +2953,12 @@
     },
     {
       "name": "TV Anhanguera Goiânia",
+      "aliases": ["TV Anhanguera"],
       "isFree": true,
       "website": "https://redeglobo.globo.com/tvanhanguera/",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "tv anhanguera"
     },
     {
       "name": "TV Antena 10",
@@ -3385,41 +3409,50 @@
     },
     {
       "name": "Globo Brasília",
+      "aliases": ["Globo DF"],
       "isFree": true,
       "website": "http://redeglobo.globo.com/globobrasilia",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "globo brasilia | globo df"
+    },
+    {
+      "name": "Globo Internacional",
+      "website": "https://redeglobo.globo.com/internacional/",
+      "priority": 8
     },
     {
       "name": "Globo Internacional Africa",
       "website": "https://globointernacional.globo.com/Africa/Paginas/home.aspx",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo Internacional"
     },
     {
       "name": "Globo Internacional Americas",
       "website": "http://globointernacional.globo.com/Americas/Paginas/home.aspx",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo Internacional"
     },
     {
       "name": "Globo Internacional Asia",
       "website": "https://globointernacional.globo.com/Asia/Paginas/home.aspx",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo Internacional"
     },
     {
       "name": "Globo Internacional Europa",
       "website": "https://globointernacional.globo.com/Europa/Paginas/home.aspx",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo Internacional"
     },
     {
       "name": "Globo Minas",
+      "aliases": ["Globo MG"],
       "isFree": true,
       "website": "http://redeglobo.globo.com/globominas/",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "globo minas | globo mg"
     },
     {
       "name": "Globo Nordeste",
@@ -3430,10 +3463,12 @@
     },
     {
       "name": "Globo São Paulo",
+      "aliases": ["Globo SP"],
       "isFree": true,
       "website": "http://redeglobo.globo.com/sao-paulo",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "globo sao paulo | globo sp -internacional"
     },
     {
       "name": "TV Goiânia Band",
@@ -3952,10 +3987,12 @@
     },
     {
       "name": "TV TEM Bauru",
+      "aliases": ["TV TEM"],
       "isFree": true,
       "website": "http://redeglobo.globo.com/sp/tvtem/",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "tv tem -itapetininga -preto -sorocaba"
     },
     {
       "name": "TV TEM Itapetininga",
@@ -4038,10 +4075,12 @@
     },
     {
       "name": "TV Vanguarda São José dos Campos",
+      "aliases": ["TV Vanguarda"],
       "isFree": true,
       "website": "http://www.vanguarda.tv/",
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "tv vanguarda -taubate"
     },
     {
       "name": "TV Vanguarda Taubaté",
@@ -4289,9 +4328,11 @@
     },
     {
       "name": "SBT Santa Catarina",
+      "aliases": ["SBT SC"],
       "isFree": true,
       "priority": 8,
-      "retransmits": "SBT"
+      "retransmits": "SBT",
+      "keywords": "sbt santa catarina | sbt sc"
     },
     {
       "name": "Record Guaíba",
@@ -4325,9 +4366,11 @@
     },
     {
       "name": "Band Rio de Janeiro",
+      "aliases": ["Band RJ", "Band Rio"],
       "isFree": true,
       "priority": 8,
-      "retransmits": "Band"
+      "retransmits": "Band",
+      "keywords": "band rj -interior | band rio -interior"
     },
     {
       "name": "RedeTV! Recife",
@@ -4343,21 +4386,27 @@
     },
     {
       "name": "Band Minas",
+      "aliases": ["Band MG"],
       "isFree": true,
       "priority": 8,
-      "retransmits": "Band"
+      "retransmits": "Band",
+      "keywords": "band minas | band mg"
     },
     {
       "name": "Band Brasília",
+      "aliases": ["Band DF"],
       "isFree": true,
       "priority": 8,
-      "retransmits": "Band"
+      "retransmits": "Band",
+      "keywords": "band brasilia | band df"
     },
     {
       "name": "SBT Brasília",
+      "aliases": ["SBT DF"],
       "isFree": true,
       "priority": 8,
-      "retransmits": "SBT"
+      "retransmits": "SBT",
+      "keywords": "sbt brasilia | sbt df"
     },
     {
       "name": "RedeTV! Fortaleza",
@@ -4458,13 +4507,15 @@
     },
     {
       "name": "Globo",
+      "aliases": ["TV Globo", "Rede Globo"],
       "isFree": true,
-      "keywords": "globo -brasilia -internacional -africa -americas -asia -europa -minas -nordeste -pernambuco -rio -de -janeiro -sao -paulo",
+      "keywords": "globo -brasilia -internacional -africa -americas -asia -europa -minas -nordeste -pernambuco -rio -sao -paulo",
       "website": "http://redeglobo.globo.com/rio",
       "priority": 4
     },
     {
       "name": "Rede TV!",
+      "aliases": ["RedeTV"],
       "isFree": true,
       "keywords": "redetv -fortaleza -minas -recife -rio -de -janeiro -tocantins",
       "website": "https://www.redetv.uol.com.br/",
@@ -4472,14 +4523,18 @@
     },
     {
       "name": "Record",
+      "aliases": ["Record TV", "Rede Record"],
       "isFree": true,
-      "priority": 4
+      "priority": 4,
+      "keywords": "record"
     },
     {
       "name": "Band",
+      "aliases": ["Bandeirantes", "TV Bandeirantes"],
       "isFree": true,
       "priority": 4,
-      "website": "https://www.band.uol.com.br/"
+      "website": "https://www.band.uol.com.br/",
+      "keywords": "band | bandeirantes"
     },
     {
       "name": "Inova",
@@ -4517,15 +4572,19 @@
     },
     {
       "name": "Globo Pernambuco",
+      "aliases": ["Globo PE"],
       "isFree": true,
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "globo pernambuco | globo pe"
     },
     {
       "name": "Globo Rio",
+      "aliases": ["Globo RJ", "Globo Rio de Janeiro"],
       "isFree": true,
       "priority": 8,
-      "retransmits": "Globo"
+      "retransmits": "Globo",
+      "keywords": "globo rio | globo rj -internacional"
     },
     {
       "name": "CNT Rio",
@@ -4679,7 +4738,7 @@
       "priority": 0
     },
     {
-      "name": "Gazeta FM 94.",
+      "name": "Gazeta FM 94.1",
       "website": "https://www.gazetaweb.com/radios/gazetaFm94-1",
       "priority": 0
     },

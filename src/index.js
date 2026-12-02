@@ -4,6 +4,7 @@ import { join, dirname } from 'path';
 
 const __dirname = dirname(dirname(fileURLToPath(import.meta.url)));
 const cache = new Map();
+const originalKeywords = new WeakMap();
 let dataDir = __dirname;
 
 function loadJson(relativePath) {
@@ -70,6 +71,7 @@ function normalizeChannel(ch, cat) {
   }
   return {
     name: ch.name,
+    aliases: ch.aliases ?? [],
     keywords: ch.keywords !== undefined ? ch.keywords : deriveKeywords(ch.name),
     retransmits: ch.retransmits ?? null,
     shortName: ch.shortName !== undefined ? ch.shortName : ch.name,
@@ -104,7 +106,89 @@ function normalizeChannels(data) {
   for (const [cat, channels] of Object.entries(data)) {
     out[cat] = channels.map((ch) => normalizeChannel(ch, cat));
   }
+  applySiblingExclusions(Object.values(out).flat());
   return out;
+}
+
+function applySiblingExclusions(channels) {
+  const nameTerms = new Map();
+  const byTerm = new Map();
+  const parents = new Map();
+  for (const channel of channels) {
+    const name = deriveKeywords(channel.name);
+    const terms = name.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    nameTerms.set(channel, terms);
+    if (channel.retransmits) parents.set(name, deriveKeywords(channel.retransmits));
+    for (const term of new Set(terms)) {
+      if (!byTerm.has(term)) byTerm.set(term, []);
+      byTerm.get(term).push(channel);
+    }
+  }
+
+  const affiliatesByParent = new Map();
+  for (const channel of channels) {
+    const seen = new Set([deriveKeywords(channel.name)]);
+    let parent = parents.get(deriveKeywords(channel.name));
+    while (parent && !seen.has(parent)) {
+      seen.add(parent);
+      if (!affiliatesByParent.has(parent)) affiliatesByParent.set(parent, new Set());
+      affiliatesByParent.get(parent).add(channel);
+      parent = parents.get(parent);
+    }
+  }
+
+  for (const channel of channels) {
+    if (typeof channel.keywords !== 'string') continue;
+    const affiliates = affiliatesByParent.get(deriveKeywords(channel.name)) ?? [];
+    const alternatives = channel.keywords.split('|').map(query => query.trim());
+    const baseKeywords = channel.keywords;
+    const sortedAffiliates = [...affiliates].sort((a, b) => nameTerms.get(a).length - nameTerms.get(b).length);
+    for (const affiliate of sortedAffiliates) {
+      const affiliateTerms = nameTerms.get(affiliate);
+      const alias = nameTerms.get(affiliate).join(' ');
+      const covered = alternatives.some(query => normalizeKeyword(query).split(/\s+/).every(term =>
+        term.startsWith('-') ? !affiliateTerms.includes(term.slice(1)) : affiliateTerms.includes(term)
+      ));
+      if (!alias || covered) continue;
+      const broader = alternatives.findIndex(query => {
+        const positive = normalizeKeyword(query).split(/\s+/).filter(term => !term.startsWith('-'));
+        return positive.length > 0 && positive.every(term => affiliateTerms.includes(term));
+      });
+      if (broader !== -1) {
+        alternatives[broader] = alternatives[broader].split(/\s+/).filter(term =>
+          !term.startsWith('-') || !affiliateTerms.includes(normalizeKeyword(term.slice(1)))
+        ).join(' ');
+        continue;
+      }
+      alternatives.push(alias);
+    }
+    const protectedTerms = new Set([...affiliates].flatMap(affiliate => {
+      const terms = nameTerms.get(affiliate);
+      return [...terms, terms.join('')];
+    }));
+    const queries = alternatives.map(query => {
+      const tokens = normalizeKeyword(query).split(/\s+/);
+      const terms = tokens.filter(token => token && !token.startsWith('-'));
+      if (!terms.length) return query.trim();
+
+      const excludes = new Set();
+      for (const other of byTerm.get(terms[0]) ?? []) {
+        if (other === channel) continue;
+        const otherTerms = nameTerms.get(other);
+        if (!terms.every(term => otherTerms.includes(term))) continue;
+        if (otherTerms.some(term => tokens.includes('-' + term))) continue;
+        const extraTerms = otherTerms.filter(term => !terms.includes(term));
+        if (!extraTerms.length) continue;
+        for (const term of [...extraTerms, otherTerms.join('')]) {
+          if (!protectedTerms.has(term) && !tokens.includes('-' + term)) excludes.add('-' + term);
+        }
+      }
+      return [query.trim(), ...excludes].join(' ');
+    });
+    const keywords = queries.join(' | ');
+    if (keywords !== baseKeywords) originalKeywords.set(channel, baseKeywords);
+    channel.keywords = keywords;
+  }
 }
 
 /**
@@ -150,8 +234,66 @@ export async function listCountries() {
   return loadJson('channels/countries.json');
 }
 
+function channelNameKey(name) {
+  return normalizeKeyword(name).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+}
+
 /**
- * Search channels by keywords (matches name and keywords).
+ * Resolve a station and its network by name, short name, or alias within a country.
+ * An ambiguous name returns null. A missing parent or a cycle leaves network null.
+ */
+export async function resolveChannel(name, countryCode) {
+  if (typeof name !== 'string' || typeof countryCode !== 'string') return null;
+  const country = countryCode.trim().toLowerCase();
+  if (!/^(?:[a-z]{2}|adult)$/.test(country)) return null;
+  const data = await getChannels(country);
+  if (!data) return null;
+
+  const channels = Object.values(data).flat();
+  const names = (channel) => [channel.name, channel.shortName, ...channel.aliases].filter(Boolean);
+  const match = (key, candidates, getNames, compact = false) => {
+    if (!key) return [];
+    const matches = candidates.filter(channel => getNames(channel).some(label => {
+      const normalized = channelNameKey(label);
+      return (compact ? normalized.replaceAll(' ', '') : normalized) === key;
+    }));
+    // The same station can appear in more than one category.
+    return [...new Map(matches.map(channel => [channelNameKey(channel.name), channel])).values()];
+  };
+  const canonical = (key) => match(key, channels, channel => [channel.name]);
+  const exact = (key) => {
+    const official = canonical(key);
+    return official.length ? official : match(key, channels, names);
+  };
+
+  const key = channelNameKey(name);
+  let found = exact(key);
+  if (!found.length) {
+    let plain = channelNameKey(name.trim().replace(new RegExp('\\.' + country + '$', 'i'), ''));
+    if (plain.startsWith(country + ' ')) plain = plain.slice(country.length + 1);
+    plain = plain.replace(/(?: (?:sd|hd|fhd|uhd|4k|8k|1080p|720p|hevc|h264|h265|backup|alter))+$/, '');
+    found = exact(plain);
+    if (!found.length) found = match(plain.replaceAll(' ', ''), channels, names, true);
+  }
+  if (found.length !== 1) return null;
+
+  const channel = found[0];
+  let network = channel;
+  const seen = new Set();
+  while (network?.retransmits) {
+    const current = channelNameKey(network.name);
+    if (seen.has(current)) {
+      network = null;
+      break;
+    }
+    seen.add(current);
+    network = canonical(channelNameKey(network.retransmits))[0] ?? null;
+  }
+  return { channel, network };
+}
+
+/**
+ * Search channels by name, short name, aliases, and keywords.
  * @param {string} keywords - Search term (case and accent insensitive)
  * @param {object} [opts]
  * @param {string[]|null} [opts.countries=null] - Country codes to search, null = all
@@ -175,8 +317,8 @@ export async function search(keywords, opts = {}) {
       if (categoriesOpt != null && !categoriesOpt.includes(cat)) continue;
       const matching = channels.filter((ch) => {
         if (!passesRetransmitsFilter(ch, retransmitsOpt)) return false;
-        const haystack = normalizeKeyword((ch.keywords ?? '') + ' ' + (ch.name ?? ''));
-        return haystack.includes(needle);
+        const haystack = normalizeKeyword([originalKeywords.get(ch) ?? ch.keywords ?? '', ch.name, ch.retransmits ?? ''].join(' '));
+        return haystack.includes(needle) || [ch.shortName, ...ch.aliases].some(label => label && normalizeKeyword(label).includes(needle));
       });
       const sorted = sortByPriority(matching);
       for (const ch of sorted) {

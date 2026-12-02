@@ -1,6 +1,7 @@
 /** Channel object (full schema) */
 export interface Channel {
   name: string;
+  aliases: string[];
   keywords: string | null;
   retransmits: string | null;
   shortName: string | null;
@@ -41,6 +42,12 @@ export function listCountries(): Promise<string[]>;
  * @param dir - Absolute or relative path to the data directory
  */
 export function setSourceDir(dir: string): void;
+
+/** Resolve a station and its network within a country. For a standalone station, network is the station itself. */
+export function resolveChannel(
+  name: string,
+  countryCode: string
+): Promise<{ channel: Channel; network: Channel | null } | null>;
 
 export interface SearchOptions {
   countries?: string[] | null;

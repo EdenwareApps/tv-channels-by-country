@@ -1762,7 +1762,8 @@
       "priority": 5
     },
     {
-      "name": "TVRI",
+      "name": "TVRI Nasional",
+      "aliases": ["TVRI"],
       "isFree": true,
       "keywords": "tvri -4 -aceh -bali -bangka -belitung -bengkulu -dki -jakarta -gorontalo -jambi -jawa -barat -tengah -timur -kalimantan -selatan -kanal -3 -lampung -maluku -nasional -nusa -tenggara -papua -riau -sport -hd -sulawesi -utara -sumatera -yogyakarta",
       "priority": 5

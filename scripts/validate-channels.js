@@ -93,6 +93,10 @@ function validate(data) {
           fail(`${label}: ${field} must be a string or null`);
         }
       }
+      if ('aliases' in channel && (!Array.isArray(channel.aliases) ||
+          channel.aliases.some(alias => typeof alias !== 'string' || !alias.trim()))) {
+        fail(`${label}: aliases must be an array of non-empty strings`);
+      }
       if ('priority' in channel) {
         if (!Number.isInteger(channel.priority) || channel.priority < 0 || channel.priority > 10) {
           fail(`${label}: priority must be an integer between 0 and 10`);
@@ -142,6 +146,9 @@ function mergeChannel(target, extra) {  for (const field of ['shortName', 'retra
     if ((target[field] === undefined || target[field] === null) && extra[field] !== undefined && extra[field] !== null) {
       target[field] = extra[field];
     }
+  }
+  if (Array.isArray(extra.aliases)) {
+    target.aliases = [...new Set([...(target.aliases ?? []), ...extra.aliases])];
   }
   if (typeof extra.keywords === 'string' && extra.keywords.trim()) {
     target.keywords = typeof target.keywords === 'string' && target.keywords.trim()

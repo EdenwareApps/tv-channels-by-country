@@ -43,6 +43,7 @@ Inside a category, channels are not sorted — order carries no meaning, `priori
 | `name` | `string` | yes | Display name, as viewers know it. Must be unique inside the file (accent/case insensitive). |
 | `keywords` | `string` | no | Extra search terms, no diacritics. `\|` separates alternatives, `-term` excludes. |
 | `shortName` | `string` | no | Acronym or short name (`RTPi` for `RTP Internacional`). Also matched by `search()`. |
+| `aliases` | `string[]` | no | Alternative names for this station, matched by `search()` and `resolveChannel()`. Omit when empty. |
 | `retransmits` | `string \| null` | no | Parent network, **only** for stations that rebroadcast another network. See [docs/affiliates-flow.md](../docs/affiliates-flow.md). |
 | `isFree` | `boolean` | no | Free-to-air. Omitted means paid. |
 | `logo` | `string \| null` | no | Logo URL (https preferred). |
@@ -121,3 +122,5 @@ npm test              # library behaviour against the built data
 - No call signs as entries unless the station is only known by its call sign (`CBFT` in Canada).
 - No test cards, promo loops, PPV events, temporary pop-up channels or placeholder names.
 - No duplicated name inside a category of the same file — merge the entries instead. The same name may appear in two categories only when the channel genuinely belongs to both (e.g. `Entertainment` + `News`).
+
+Use `resolveChannel(name, countryCode)` for station identification. It returns the matched `channel` and the root `network`. For a standalone station, both refer to the same entry. Aliases belong to the station they name, even when it retransmits another network. Use `keywords` for search expressions.
